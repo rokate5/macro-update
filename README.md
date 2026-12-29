@@ -17,7 +17,7 @@
 
 통합 매크로는 매일 반복되는 물품 배분 입력을 대신해 주는 윈도우 앱입니다. 수십 명의 명단과 그날의 물품 목록을 사람이 하나씩 입력하면 시간이 오래 걸리고, 같은 사람에게 두 번 주거나 수량을 잘못 넣는 실수도 생기기 쉽습니다. 이 앱은 명단과 목록을 읽어 배분 계획을 먼저 보여 주고, 사용자가 확인하면 입력을 진행한 뒤 결과를 기록으로 남깁니다.
 
-처음에는 따로 쓰던 다섯 개의 파이썬 스크립트였습니다. 이것을 하나로 합치고, 까만 명령창 대신 버튼과 표가 있는 화면을 붙이고, 설치와 업데이트까지 되는 지금의 앱으로 발전시켰습니다.
+지점이 여러 곳인 지역 푸드뱅크에서 배분 업무를 하면서, 매일 되풀이되는 입력을 줄이려고 직접 만들었습니다. 처음에는 따로 쓰던 다섯 개의 파이썬 스크립트였습니다. 이것을 하나로 합치고, 까만 명령창 대신 버튼과 표가 있는 화면을 붙이고, 설치와 업데이트까지 되는 지금의 앱으로 발전시켰습니다.
 
 ### 주요 기능
 
@@ -25,7 +25,7 @@
 |---|---|
 | 배분 자동 입력 | 명단과 물품 목록으로 배분량을 계산하고, 확인을 받은 뒤 입력합니다. |
 | 지난 날짜 배분 | 빠뜨린 배분을 해당 날짜로 정리해 입력합니다. |
-| 지점별 현황 | 여러 지점이 오늘 어디까지 배분했는지 한 화면에서 봅니다. |
+| 지점별 현황 | 여러 지점이 오늘 어디까지 배분했는지 한 화면에서 봅니다. 다른 지점의 새 기록은 저절로 나타납니다. |
 | 실수 찾기 | 목록과 다르게 나간 물품을 빨간색으로 알려 줍니다. |
 | 두 번 배분 막기 | 이미 저장한 물품은 다시 실행해도 건너뜁니다. |
 | 자동 기록 | 배분 결과를 월별, 지점별로 정리해 보관합니다. |
@@ -68,6 +68,17 @@ flowchart LR
 
 이 저장소에는 이용자 정보가 없습니다. 앱이 이 저장소에 하는 일은 새 버전을 확인하고 내려받는 것뿐이며, 이곳으로 자료를 보내지 않습니다.
 
+### 만든 사람
+
+| | |
+|---|---|
+| 기획, 제작, 관리 | [@rokate5](https://github.com/rokate5) |
+| 쓰는 곳 | 지역 푸드뱅크의 물품 배분 업무 |
+| 시작 | 2026년 10월 첫 스크립트, 11월 통합 |
+| 만든 도구 | Python, Qt(PySide6), Claude |
+
+개인이 업무를 돕기 위해 만든 프로그램이며, 특정 기관의 공식 배포물이 아닙니다.
+
 ---
 
 ## English
@@ -76,7 +87,7 @@ flowchart LR
 
 Macro Update is the release channel for **통합 매크로** ("Integrated Macro"), a Windows desktop app that takes over the repetitive data entry involved in distributing donated goods. Entering dozens of recipients and a daily item list by hand is slow, and it invites mistakes such as serving the same person twice or typing the wrong quantity. The app reads the recipient list and the item list, shows a distribution plan for review, enters it once the user approves, and keeps a record of the result.
 
-It began as five separate Python scripts. They were merged into one program, given a proper graphical interface in place of a console window, and finally packaged as an installable app that keeps itself up to date.
+It was written by someone who handles distribution for a local food bank with several branches, to cut down on the typing that had to be repeated every day. It began as five separate Python scripts. They were merged into one program, given a proper graphical interface in place of a console window, and finally packaged as an installable app that keeps itself up to date.
 
 ### Features
 
@@ -84,7 +95,7 @@ It began as five separate Python scripts. They were merged into one program, giv
 |---|---|
 | Automated entry | Calculates quantities from the lists and enters them after the user confirms the plan. |
 | Backdated entry | Records missed distributions under the correct past date. |
-| Branch overview | Shows on one screen how far each branch has progressed today. |
+| Branch overview | Shows on one screen how far each branch has progressed today, and new records from other branches appear on their own. |
 | Mistake detection | Highlights items that were handed out differently from the plan. |
 | Duplicate protection | Skips items that have already been saved, even if the task is run again. |
 | Automatic records | Files results by month and by branch. |
@@ -116,12 +127,24 @@ If a new version appears while the app is in use, it asks first, and it never in
 
 This repository contains no recipient information. The app only checks for and downloads new versions here, and never uploads anything to it.
 
+### Credits
+
+| | |
+|---|---|
+| Design, development, maintenance | [@rokate5](https://github.com/rokate5) |
+| Used for | Goods distribution at a local food bank |
+| Started | First script in October 2026, merged in November |
+| Made with | Python, Qt (PySide6), Claude |
+
+This is a personal project made to support day-to-day work. It is not an official release of any organisation.
+
 ---
 
 ## 업데이트 내역 / Changelog
 
 | 버전 | 날짜 | 달라진 점 | What changed |
 |---|---|---|---|
+| **v2.9** | 2026-12-29 | 다른 지점의 기록이 저절로 보임 | Records from other branches appear automatically |
 | **v2.8** | 2026-12-29 | 인터넷 자동 업데이트, 업데이트 내역 창 | Updates over the internet, in-app changelog |
 | **v2.7** | 2026-12-29 | 어두운 화면, 사내 공유 폴더로 자동 업데이트 | Dark mode, updates through a shared folder |
 | **v2.6** | 2026-12-29 | 설치 프로그램, 바탕화면 아이콘 | Installer and desktop icon |
@@ -147,4 +170,4 @@ This repository contains no recipient information. The app only checks for and d
 
 ---
 
-<sub>내부 업무용으로 만든 프로그램입니다. / Built for internal use.</sub>
+<sub>내부 업무용으로 만든 프로그램이라 외부 사용은 지원하지 않습니다. / Built for internal use; no external support is provided.</sub>
