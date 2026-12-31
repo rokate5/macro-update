@@ -25,13 +25,15 @@
 |---|---|
 | 배분 자동 입력 | 명단과 물품 목록으로 배분량을 계산하고, 확인을 받은 뒤 입력합니다. |
 | 지난 날짜 배분 | 빠뜨린 배분을 해당 날짜로 정리해 입력합니다. |
-| 입고 입력 | 들어온 물품의 수량과 금액을 표에 적으면 입고 등록까지 마칩니다. 이미 저장한 것은 빼고 넣습니다. |
+| 입고 입력 | 영수증의 수량과 금액을 숫자패드로 치면 앱이 더하고 입고 등록까지 마칩니다. 이미 저장한 것은 빼고 넣습니다. |
+| 하루 단가 | 여러 번 나눠 넣은 입고를 모두 더해, 지점마다 그날의 개당 단가를 보여 줍니다. |
 | 목록표 인쇄 | 그날의 배분 목록을 A4 한 장에 맞춰 인쇄하거나 PDF로 저장합니다. |
 | 지점별 현황 | 여러 지점이 오늘 어디까지 배분했는지 한 화면에서 봅니다. 다른 지점의 새 기록은 저절로 나타납니다. |
 | 회사 이름 알아보기 | 목록에 이름이 줄여 적혀 있거나 표기가 달라도 같은 회사로 알아보고, 애매하면 직접 고르게 합니다. |
 | 실수 찾기 | 목록과 다르게 나간 물품을 빨간색으로 알려 줍니다. |
 | 두 번 배분 막기 | 이미 저장한 물품은 다시 실행해도 건너뜁니다. |
 | 자동 기록 | 배분 결과를 월별, 지점별로 정리해 보관합니다. |
+| 도움말과 연습 | 지금 하는 일에 맞는 도움말을 화면 옆에 펼쳐 보여 주고, 저장 없이 입력을 연습할 수 있습니다. |
 | 자동 업데이트 | 앱을 켜면 이 저장소에서 새 버전을 확인하고 스스로 바꿉니다. |
 
 ### 이 저장소의 파일
@@ -98,13 +100,15 @@ It was written by someone who handles distribution for a local food bank with se
 |---|---|
 | Automated entry | Calculates quantities from the lists and enters them after the user confirms the plan. |
 | Backdated entry | Records missed distributions under the correct past date. |
-| Intake entry | Registers incoming goods from a simple table of quantities and amounts, skipping anything already saved. |
+| Intake entry | Adds up receipts typed on the number pad and registers the incoming goods, skipping anything already saved. |
+| Daily unit price | Adds up everything received that day, however many times it was entered, and shows the unit price for each branch. |
 | Printable list | Fits the day's item list onto a single A4 page for printing or saving as a PDF. |
 | Branch overview | Shows on one screen how far each branch has progressed today, and new records from other branches appear on their own. |
 | Company name matching | Recognises abbreviated or differently written company names, and asks the user when it is unsure. |
 | Mistake detection | Highlights items that were handed out differently from the plan. |
 | Duplicate protection | Skips items that have already been saved, even if the task is run again. |
 | Automatic records | Files results by month and by branch. |
+| Built-in help | Opens help for the current step beside the screen, and offers a practice mode that saves nothing. |
 | Self-updating | Checks this repository on launch and installs new versions by itself. |
 
 ### Files in this repository
@@ -150,6 +154,8 @@ This is a personal project made to support day-to-day work. It is not an officia
 
 | 버전 | 날짜 | 달라진 점 | What changed |
 |---|---|---|---|
+| **v5.0** | 2026-12-31 | 지점별 하루 단가, 화면마다 나오는 도움말과 입력 연습, 새 첫 화면 | Daily unit price per branch, contextual help and practice mode, new home screen |
+| **v4.1** | 2026-12-31 | 입고 입력의 분류가 잘못 저장될 수 있던 문제 고침, 숫자패드 한 손으로 하는 입고 입력 | Fixed intake that could be saved under the wrong category, one-handed keypad entry |
 | **v4.0** | 2026-12-31 | 입고 입력, 목록표 인쇄, 명단 한 번만 넣기, 설정 화면, 새로 정리한 화면 | Intake entry, printable list, recipient list entered once, settings page, redesigned screens |
 | **v3.0** | 2026-12-31 | 회사 이름 알아보기, 예전 기록 한곳에 모으기 | Company name matching, one-time gathering of old records |
 | **v2.9** | 2026-12-29 | 다른 지점의 기록이 저절로 보임 | Records from other branches appear automatically |
