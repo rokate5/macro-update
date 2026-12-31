@@ -25,7 +25,10 @@
 |---|---|
 | 배분 자동 입력 | 명단과 물품 목록으로 배분량을 계산하고, 확인을 받은 뒤 입력합니다. |
 | 지난 날짜 배분 | 빠뜨린 배분을 해당 날짜로 정리해 입력합니다. |
+| 입고 입력 | 들어온 물품의 수량과 금액을 표에 적으면 입고 등록까지 마칩니다. 이미 저장한 것은 빼고 넣습니다. |
+| 목록표 인쇄 | 그날의 배분 목록을 A4 한 장에 맞춰 인쇄하거나 PDF로 저장합니다. |
 | 지점별 현황 | 여러 지점이 오늘 어디까지 배분했는지 한 화면에서 봅니다. 다른 지점의 새 기록은 저절로 나타납니다. |
+| 회사 이름 알아보기 | 목록에 이름이 줄여 적혀 있거나 표기가 달라도 같은 회사로 알아보고, 애매하면 직접 고르게 합니다. |
 | 실수 찾기 | 목록과 다르게 나간 물품을 빨간색으로 알려 줍니다. |
 | 두 번 배분 막기 | 이미 저장한 물품은 다시 실행해도 건너뜁니다. |
 | 자동 기록 | 배분 결과를 월별, 지점별로 정리해 보관합니다. |
@@ -95,7 +98,10 @@ It was written by someone who handles distribution for a local food bank with se
 |---|---|
 | Automated entry | Calculates quantities from the lists and enters them after the user confirms the plan. |
 | Backdated entry | Records missed distributions under the correct past date. |
+| Intake entry | Registers incoming goods from a simple table of quantities and amounts, skipping anything already saved. |
+| Printable list | Fits the day's item list onto a single A4 page for printing or saving as a PDF. |
 | Branch overview | Shows on one screen how far each branch has progressed today, and new records from other branches appear on their own. |
+| Company name matching | Recognises abbreviated or differently written company names, and asks the user when it is unsure. |
 | Mistake detection | Highlights items that were handed out differently from the plan. |
 | Duplicate protection | Skips items that have already been saved, even if the task is run again. |
 | Automatic records | Files results by month and by branch. |
@@ -144,6 +150,8 @@ This is a personal project made to support day-to-day work. It is not an officia
 
 | 버전 | 날짜 | 달라진 점 | What changed |
 |---|---|---|---|
+| **v4.0** | 2026-12-31 | 입고 입력, 목록표 인쇄, 명단 한 번만 넣기, 설정 화면, 새로 정리한 화면 | Intake entry, printable list, recipient list entered once, settings page, redesigned screens |
+| **v3.0** | 2026-12-31 | 회사 이름 알아보기, 예전 기록 한곳에 모으기 | Company name matching, one-time gathering of old records |
 | **v2.9** | 2026-12-29 | 다른 지점의 기록이 저절로 보임 | Records from other branches appear automatically |
 | **v2.8** | 2026-12-29 | 인터넷 자동 업데이트, 업데이트 내역 창 | Updates over the internet, in-app changelog |
 | **v2.7** | 2026-12-29 | 어두운 화면, 사내 공유 폴더로 자동 업데이트 | Dark mode, updates through a shared folder |
